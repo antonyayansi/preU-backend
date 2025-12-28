@@ -20,7 +20,7 @@ return new class extends Migration
             $table->foreign('carreras_id')->references('id')->on('carreras')->onDelete('cascade');
             $table->string('nombre');
             $table->text('descripcion')->nullable();
-            $table->time('duracion')->default('00:60:00');
+            $table->integer('duracion_minutos')->default(60);
             $table->decimal('puntaje_total', 5, 2)->default(20.00);
             $table->boolean('activo')->default(true);
             $table->timestamps();
