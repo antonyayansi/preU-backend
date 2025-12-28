@@ -1,0 +1,20 @@
+meta {
+  name: getUser
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{apiPreU}}/user
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjkwMDgvYXBpL2xvZ2luIiwiaWF0IjoxNzY2ODAyNDc3LCJleHAiOjE3NjY4MDYwNzcsIm5iZiI6MTc2NjgwMjQ3NywianRpIjoibVhpcktSSVJqNmQ3OUdEbyIsInN1YiI6IjEiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3Iiwicm9sZSI6bnVsbH0.Sdovkg96LEV8wvkvjxpC4IRpoZR_CLCqANOedzS2xt8
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

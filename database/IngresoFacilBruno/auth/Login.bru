@@ -1,0 +1,23 @@
+meta {
+  name: Login
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{apiPreU}}/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email" : "antonyayansi@gmail.com",
+    "password" : "77021318"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

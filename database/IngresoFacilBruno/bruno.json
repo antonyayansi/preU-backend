@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "IngresoFacilBruno",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
